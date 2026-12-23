@@ -1,0 +1,38 @@
+[workspace]
+name = "pablo-openpi"
+version = "0.1.0"
+description = "OpenPI backend workspace for PABLO ROS 2"
+channels = [
+    "https://prefix.dev/robostack-lyrical",
+    "https://prefix.dev/conda-forge"
+]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.14.*"
+
+# ROS 2
+ros-lyrical-ros-base = "*"
+ros-lyrical-rmw-cyclonedds-cpp = "*"
+
+# Build tools
+colcon-common-extensions = "*"
+colcon-core = ">=0.20"
+compilers = "*"
+cmake = "*"
+ninja = "*"
+make = "*"
+pkg-config = "*"
+
+# Development tools
+pytest = "*"
+pre-commit = "*"
+
+[activation.env]
+RMW_IMPLEMENTATION = "rmw_cyclonedds_cpp"
+
+[tasks]
+build = "colcon build --base-paths src --symlink-install --cmake-args -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY"
+test = "colcon test"
+test-result = "colcon test-result --verbose"
+clean = "rm -rf build install log"

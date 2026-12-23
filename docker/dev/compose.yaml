@@ -1,0 +1,25 @@
+x-ros-environment: &ros-environment
+  RMW_IMPLEMENTATION: rmw_cyclonedds_cpp
+  ROS_DOMAIN_ID: "0"
+
+services:
+  openpi_container:
+    image: openpi-dev:lyrical
+    build:
+      context: ../../workspaces/openpi_ws/.config/dev
+      dockerfile: Dockerfile
+    container_name: openpi_dev
+    privileged: true
+    network_mode: host
+    command: /bin/bash
+    tty: true
+    ipc: host
+    volumes:
+      - ../../workspaces/openpi_ws:/app
+      - ../../packages:/app/src
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - /dev:/dev
+    environment:
+      <<: *ros-environment
+      QT_X11_NO_MITSHM: 1
+      DISPLAY: ${DISPLAY}

@@ -1,0 +1,16 @@
+# Pixi environments
+**/.pixi/
+
+# ROS 2 build artifacts
+**/build/
+**/install/
+**/log/
+
+# Python
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+
+# IDE
+.vscode/
+.idea/
