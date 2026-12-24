@@ -37,6 +37,12 @@ ENV LC_ALL=C.UTF-8
 
 USER $USERNAME
 
+# Expose globally installed Pixi tools
+ENV PATH="/home/${USERNAME}/.pixi/bin:${PATH}"
+
+# Install Pixi ROS dependency management tool
+RUN pixi global install pixi-ros
+
 WORKDIR /app
 
 # Initialize the environment in interactive shells

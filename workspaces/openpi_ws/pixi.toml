@@ -7,6 +7,7 @@ channels = [
     "https://prefix.dev/robostack-lyrical",
 ]
 platforms = ["linux-64"]
+preview = ["pixi-build"]
 
 [dependencies]
 python = "3.14.*"
@@ -28,6 +29,10 @@ pkg-config = "*"
 pytest = "*"
 pre-commit = "*"
 ros-lyrical-rviz2 = ">=15.2.6,<16"
+ros-lyrical-ros2cli = "*"
+
+[activation]
+scripts = ["install/setup.bash"]
 
 [activation.env]
 RMW_IMPLEMENTATION = "rmw_cyclonedds_cpp"
@@ -37,3 +42,4 @@ build = "colcon build --base-paths src --symlink-install --cmake-args -DPython_F
 test = "colcon test"
 test-result = "colcon test-result --verbose"
 clean = "rm -rf build install log"
+
