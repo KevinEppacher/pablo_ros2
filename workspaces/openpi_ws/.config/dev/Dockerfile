@@ -20,6 +20,21 @@ RUN apt-get update && \
 # Copy environment initialization script
 COPY entrypoint.sh /usr/local/bin/pablo_entrypoint.sh
 
+# Install system dependencies, including Mesa drivers required for RViz2 rendering
+RUN apt-get update && \
+    apt-get install -y \
+        sudo \
+        libglx-mesa0 \
+        libegl-mesa0 \
+        libgl1-mesa-dri && \
+    echo "$USERNAME ALL=(root) NOPASSWD:ALL" > /etc/sudoers.d/$USERNAME && \
+    chmod 0440 /etc/sudoers.d/$USERNAME && \
+    rm -rf /var/lib/apt/lists/*
+
+# Configure UTF-8 locale required by RViz2 and other Qt applications
+ENV LANG=C.UTF-8
+ENV LC_ALL=C.UTF-8
+
 USER $USERNAME
 
 WORKDIR /app

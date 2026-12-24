@@ -3,8 +3,8 @@ name = "pablo-openpi"
 version = "0.1.0"
 description = "OpenPI backend workspace for PABLO ROS 2"
 channels = [
+    "https://prefix.dev/conda-forge",
     "https://prefix.dev/robostack-lyrical",
-    "https://prefix.dev/conda-forge"
 ]
 platforms = ["linux-64"]
 
@@ -27,6 +27,7 @@ pkg-config = "*"
 # Development tools
 pytest = "*"
 pre-commit = "*"
+ros-lyrical-rviz2 = ">=15.2.6,<16"
 
 [activation.env]
 RMW_IMPLEMENTATION = "rmw_cyclonedds_cpp"
