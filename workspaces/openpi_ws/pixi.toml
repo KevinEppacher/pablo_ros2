@@ -26,17 +26,21 @@ make = "*"
 pkg-config = "*"
 
 # Development tools
-pytest = "*"
 pre-commit = "*"
 ros-lyrical-rviz2 = ">=15.2.6,<16"
 ros-lyrical-ros2cli = "*"
 
 [activation]
-scripts = [".config/dev/activate.bash"]
+scripts = [".config/dev/scripts/bash/activate.bash"]
 
 [tasks]
 build = "colcon build --base-paths src --symlink-install --cmake-args -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY"
-test = "colcon test --base-paths src"
+test = "colcon test --base-paths src --return-code-on-test-failure"
 test-result = "colcon test-result --verbose"
 clean = "rm -rf build install log"
 
+[dev]
+# Workspace source dependencies
+ros-lyrical-pablo-core = {path = "src/pablo_core/package.xml"}
+ros-lyrical-test-ament-cmake = {path = "src/test_ament_cmake/package.xml"}
+ros-lyrical-test-ament-python = {path = "src/test_ament_python/package.xml"}
