@@ -12,7 +12,7 @@ RUN if ! id -u $USER_UID >/dev/null 2>&1; then \
     fi
 
 # Copy environment initialization script
-COPY init_pixi.bash /usr/local/bin/pixi_dev_init.sh
+COPY scripts/bash/init_pixi.bash /usr/local/bin/pixi_dev_init.sh
 
 # Install system dependencies, including Mesa drivers required for RViz2 rendering
 RUN apt-get update && \
@@ -40,7 +40,7 @@ RUN pixi global install pixi-ros==0.7.0
 WORKDIR /app
 
 # Initialize the environment in interactive shells
-RUN echo 'source /app/.config/dev/.bash_aliases' >> ~/.bashrc && \
+RUN echo 'source /app/.config/dev/scripts/bash/.bash_aliases' >> ~/.bashrc && \
     echo 'source /usr/local/bin/pixi_dev_init.sh' >> ~/.bashrc
 
 ENTRYPOINT []

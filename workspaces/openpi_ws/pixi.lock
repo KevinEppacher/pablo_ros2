@@ -19,6 +19,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/ast-serialize-0.13.1-py311hf77984d_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/atk-1.0-2.38.0-hc5c8e38_5.conda
       - conda: https://prefix.dev/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/binutils_linux-64-2.46.1-bootstrap_h4852527_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/bullet-cpp-3.25-h3e4d06c_6.conda
       - conda: https://prefix.dev/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda
       - conda: https://prefix.dev/conda-forge/linux-64/c-ares-1.34.9-hebe6cf0_0.conda
@@ -31,12 +32,14 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/compilers-2.0.0-ha770c72_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/conda-gcc-specs-15.3.0-h8846f6e_10.conda
       - conda: https://prefix.dev/conda-forge/linux-64/console_bridge-1.0.2-h4dbf13b_2.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/coreutils-9.13-hebe6cf0_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/coverage-7.18.0-py314h93e9acf_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cppcheck-2.23.0-py314hf6b7448_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cryptography-51.0.1-py311hc91d8b8_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cxx-compiler-2.0.0-hdab9b82_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cyclonedds-11.0.1-h9a70dda_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cyrus-sasl-2.1.28-h932d562_3.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/cython-3.3.2-py314he5485c0_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/dbus-1.16.2-he8c428d_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/double-conversion-3.4.0-hd2095e1_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/eigen-5.0.1-h19c2612_3.conda
@@ -52,11 +55,14 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/fribidi-1.0.18-h7cc23a3_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gcc-15.3.0-hc6a0c74_10.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gcc_impl_linux-64-15.3.0-h56f04ad_10.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/gcc_linux-64-15.3.0-h7df7c86_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gdk-pixbuf-2.44.8-he37c42e_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gettext-1.0-h0e23cf9_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gettext-tools-1.0-h3f4dcc1_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gfortran-15.3.0-hc6a0c74_10.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gfortran_impl_linux-64-15.3.0-h27ced10_10.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/git-2.56.1-pl5440hd619e0c_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/git-lfs-3.8.1-h2c09266_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/glew-2.3.0-hc0adcfb_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gmock-1.18.0-h48ecd08_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/graphite2-1.3.15-h54a6638_1.conda
@@ -66,6 +72,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/gts-0.7.6-hc66887a_5.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gxx-15.3.0-hc6a0c74_10.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gxx_impl_linux-64-15.3.0-h90d9265_10.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/gxx_linux-64-15.3.0-h64b5e61_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gz-cmake-5.2.0-h6cc0bb8_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gz-math-9.3.0-hee09d93_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/gz-math-python-9.3.0-py314hb0bc67b_3.conda
@@ -180,7 +187,9 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/orocos-kdl-1.5.4-h761dd02_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pango-1.58.2-h2f58602_3.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/patch-2.8-h280c20c_1003.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pcre2-10.49-h8b3dc9c_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/perl-5.44.0-1_h7cc23a3_perl5.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pixman-0.46.4-h54a6638_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pkg-config-0.29.2-h1114479_1013.conda
       - conda: https://prefix.dev/conda-forge/linux-64/psutil-7.2.2-py314hfe1a184_4.conda
@@ -293,6 +302,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/osrf_pycommon-0.2.1-pyhd8ed1ab_0.tar.bz2
       - conda: https://prefix.dev/conda-forge/noarch/packaging-26.4-pyhc364b38_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/pathspec-1.1.1-pyhd8ed1ab_0.conda
+      - conda: https://prefix.dev/conda-forge/noarch/pip-26.3.1-pyh145f28c_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/platformdirs-4.16.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/pluggy-1.7.0-pyh5ded981_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/pre-commit-4.7.0-pyha770c72_1.conda
@@ -323,8 +333,22 @@ environments:
       - conda: https://prefix.dev/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://prefix.dev/conda-forge/noarch/virtualenv-21.19.0-pyh5ded981_0.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-2.8.8-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-gtest-2.8.8-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-mypy-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-pytest-2.8.8-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-copyright-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-flake8-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-lint-auto-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-lint-common-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-mypy-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-pep257-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-xmllint-0.20.6-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-launch-3.9.8-hb0f4dca_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-rmw-cyclonedds-cpp-4.1.5-hb0f4dca_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros-base-0.13.0-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros-environment-4.5.1-hb0f4dca_30.conda
+      - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros-workspace-1.0.3-hb0f4dca_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros2cli-0.40.9-hb0f4dca_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-rviz2-15.2.6-hb0f4dca_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-action-msgs-2.4.5-np2py314h53a0733_30.conda
@@ -646,6 +670,16 @@ packages:
   run_exports: {}
   size: 3653596
   timestamp: 1791565448287
+- conda: https://prefix.dev/conda-forge/linux-64/binutils_linux-64-2.46.1-bootstrap_h4852527_3.conda
+  sha256: c9b0d033adf1b3e83b15b0f6b6d6505a3ef8fbe67560033769ec8ea6a9aca1ab
+  md5: c69c5b5c980321c28bf54d6e770a20c9
+  depends:
+  - binutils_impl_linux-64 2.46.1 bootstrap_h59bd682_3
+  license: GPL-3.0-only
+  license_family: GPL
+  run_exports: {}
+  size: 36185
+  timestamp: 1791565475260
 - conda: https://prefix.dev/conda-forge/linux-64/bullet-cpp-3.25-h3e4d06c_6.conda
   sha256: c8a72436c27ef6012a69696cb9f775078c2b9b2131feb5fdca9774c71faa5123
   md5: 5d9d3070c5bdc1d47fab6f337739b3e9
@@ -843,6 +877,17 @@ packages:
     - console_bridge >=1.0.2,<1.1.0a0
   size: 22755
   timestamp: 1793781075668
+- conda: https://prefix.dev/conda-forge/linux-64/coreutils-9.13-hebe6cf0_0.conda
+  sha256: e246b686e1a7492a66b0be17f1cb0b1d8e0e66dfb5fabc828805bbaab8b5ed33
+  md5: 725f188923aecf2b64b2a14dfefe2751
+  depends:
+  - __glibc >=2.17,<3.0.a0
+  - libgcc >=15
+  license: GPL-3.0-or-later
+  license_family: GPL
+  run_exports: {}
+  size: 3758404
+  timestamp: 1798130130831
 - conda: https://prefix.dev/conda-forge/linux-64/coverage-7.18.0-py314h93e9acf_1.conda
   sha256: 854f41df77d6da1d04e85ce36d2a611a5e0f263c9d56d7ec85a9ba98c41317b1
   md5: 988ce474d4047eff2dc49df40e64ef98
@@ -935,6 +980,20 @@ packages:
     - cyrus-sasl >=2.1.28,<3.0a0
   size: 236154
   timestamp: 1797769152431
+- conda: https://prefix.dev/conda-forge/linux-64/cython-3.3.2-py314he5485c0_0.conda
+  sha256: d6bde85903f4435be52140edab9bb3635aa21b811052451d5a8c936f4708878f
+  md5: cafb07cd43c21e9450d25cc6a5845095
+  depends:
+  - __glibc >=2.17,<3.0.a0
+  - libgcc >=15
+  - libstdcxx >=15
+  - python >=3.14,<3.15.0a0
+  - python_abi 3.14.* *_cp314
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 4071716
+  timestamp: 1795587339355
 - conda: https://prefix.dev/conda-forge/linux-64/dbus-1.16.2-he8c428d_2.conda
   sha256: 87a0a42d4ccc527597eff3234509dfb03e0d9bf67d5e2b6fc758e2ef389d8abe
   md5: a6eb37b51be1a9a654dc3a8aca039b1a
@@ -1153,6 +1212,20 @@ packages:
   run_exports: {}
   size: 81746179
   timestamp: 1797950070283
+- conda: https://prefix.dev/conda-forge/linux-64/gcc_linux-64-15.3.0-h7df7c86_4.conda
+  sha256: 3fa77f46e33768fb08d9b884304e2c70d359f275e3f7967a9dbab6b49c902928
+  md5: bd99d9e19fff2fe141494fb7dde69aa1
+  depends:
+  - gcc_impl_linux-64 15.3.0.*
+  - binutils_linux-64
+  - sysroot_linux-64
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    strong:
+    - libgcc >=15
+  size: 29920
+  timestamp: 1794973523904
 - conda: https://prefix.dev/conda-forge/linux-64/gdk-pixbuf-2.44.8-he37c42e_4.conda
   sha256: aab954771c322e156de5dde28a253df590f80fdc4dab699358a3d07a565b5e1c
   md5: 7830ef3198bc92f547cde3a70b776fc9
@@ -1232,6 +1305,33 @@ packages:
   run_exports: {}
   size: 20412585
   timestamp: 1797950219244
+- conda: https://prefix.dev/conda-forge/linux-64/git-2.56.1-pl5440hd619e0c_1.conda
+  sha256: 05b4facad933b473f1f993a86000bba1afe7899abe851256880588f850f1f6ff
+  md5: 2a3c1fabbf708c4bcf72b64075716e0e
+  depends:
+  - __glibc >=2.17,<3.0.a0
+  - libcurl >=8.23.0,<9.0a0
+  - libexpat >=2.9.0,<3.0a0
+  - libgcc >=15
+  - libiconv >=1.18,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - openssl >=3.5.9,<4.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - perl 5.*
+  constrains:
+  - __glibc >=2.17
+  license: GPL-2.0-or-later and LGPL-2.1-or-later
+  run_exports: {}
+  size: 12477921
+  timestamp: 1795002064932
+- conda: https://prefix.dev/conda-forge/linux-64/git-lfs-3.8.1-h2c09266_0.conda
+  sha256: 0989aa942a936cc8e51febb2fcc9dbe7825c53b7b0304aa3976f1b95c29cae58
+  md5: 2b653ac8fe3ecfeadddc76e526487dae
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 5253503
+  timestamp: 1792702148617
 - conda: https://prefix.dev/conda-forge/linux-64/glew-2.3.0-hc0adcfb_1.conda
   sha256: 6fb6bb3e8279c01bef549091069632093afedeeeb35f254aed29e1ea0ba5b2e3
   md5: f7e958a01ca7909e42d29ef91f847fbc
@@ -1378,6 +1478,22 @@ packages:
   run_exports: {}
   size: 17015221
   timestamp: 1797950255642
+- conda: https://prefix.dev/conda-forge/linux-64/gxx_linux-64-15.3.0-h64b5e61_4.conda
+  sha256: 70a7d27f3ed603437778c4f273db87bebaf5f3a7cfd9456fd4d06a41e0b82501
+  md5: c393fb811727ea92fd579f49b31ed31e
+  depends:
+  - gxx_impl_linux-64 15.3.0.*
+  - gcc_linux-64 ==15.3.0 h7df7c86_4
+  - binutils_linux-64
+  - sysroot_linux-64
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    strong:
+    - libstdcxx >=15
+    - libgcc >=15
+  size: 28339
+  timestamp: 1794973523904
 - conda: https://prefix.dev/conda-forge/linux-64/gz-cmake-5.2.0-h6cc0bb8_0.conda
   sha256: 31612ee9e01f996df8af84b147cadffb145ae746f624d28e8c0795733ef84c46
   md5: a8cba452095749ecb9726dbc6ad7f805
@@ -3056,6 +3172,17 @@ packages:
     - libpango >=1.58.2,<2.0a0
   size: 15014
   timestamp: 1792050659391
+- conda: https://prefix.dev/conda-forge/linux-64/patch-2.8-h280c20c_1003.conda
+  sha256: 5d48e3826015befd1453f015870bd1db1cdcfe29e93001cb2d125b6f7c1da095
+  md5: 8d1a1da6a002b359af180dedd94a7a07
+  depends:
+  - __glibc >=2.17,<3.0.a0
+  - libgcc >=14
+  license: GPL-3.0-or-later
+  license_family: GPL
+  run_exports: {}
+  size: 110235
+  timestamp: 1786290759191
 - conda: https://prefix.dev/conda-forge/linux-64/pcre2-10.49-h8b3dc9c_0.conda
   sha256: 63784a2dd0231cf8944b31a781b4ebab48954a94cd455d13585874370e46b658
   md5: db724d35be3a1c7b6cd49b7a03de4027
@@ -3071,6 +3198,22 @@ packages:
     - pcre2 >=10.49,<10.50.0a0
   size: 1234818
   timestamp: 1793902484896
+- conda: https://prefix.dev/conda-forge/linux-64/perl-5.44.0-1_h7cc23a3_perl5.conda
+  build_number: 1
+  sha256: 43afad1c27c24ccc40d98461ab7e1648ccac876421a8783167861ae19c4edc83
+  md5: 474944e9c978cc84911f1c1f9eaa8bb2
+  depends:
+  - __glibc >=2.17,<3.0.a0
+  - libgcc >=15
+  - libxcrypt >=4.4.38
+  license: GPL-1.0-or-later OR Artistic-1.0-Perl
+  run_exports:
+    weak:
+    - perl >=5.44.0,<5.45.0a0
+    noarch:
+    - perl >=5.44.0,<6.0a0
+  size: 11438995
+  timestamp: 1790621296165
 - conda: https://prefix.dev/conda-forge/linux-64/pixman-0.46.4-h54a6638_3.conda
   sha256: 829d8288764282de5a9f7b9169acb75cc7dc0b6c3fe2535cfe87dea3436bbc5d
   md5: 0ee5bb30034b081a1386c1e2c98ab0a7
@@ -4572,6 +4715,17 @@ packages:
   run_exports: {}
   size: 56559
   timestamp: 1777271601895
+- conda: https://prefix.dev/conda-forge/noarch/pip-26.3.1-pyh145f28c_0.conda
+  sha256: 6af74714374c2e31cbcf04343fd131e8dcef517a3c0a68fb3592020633234b8b
+  md5: 9c9f3658b68d961ae0e22b36dec97103
+  depends:
+  - ca-certificates >=2026.10.19
+  - python >=3.13.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 1132396
+  timestamp: 1796913577124
 - conda: https://prefix.dev/conda-forge/noarch/platformdirs-4.16.0-pyh5ded981_0.conda
   sha256: d878900739cac3dcd1a25ba0b73306fcc9c0db5d7961edbe8be4f3f6e56fac95
   md5: 761148d493b6e542b5ec90de345dcc3c
@@ -4932,6 +5086,126 @@ packages:
   run_exports: {}
   size: 2819386
   timestamp: 1797586096230
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-2.8.8-hb0f4dca_30.conda
+  sha256: bc7d617efeea46660d04f985b8b770a1fd51814cddc51e05e3a3976c7b5c1231
+  md5: 5b57f2904438697a564e24bea51ae34c
+  attestations_sha256: 4c12ef921371636f829b9e835cd7dd0352d00fb6f943c19c48bfe1806da32460
+  depends:
+  - ros2-ament-cmake ==2.8.8
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2063
+  timestamp: 1792751028464
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-gtest-2.8.8-hb0f4dca_30.conda
+  sha256: ca339b2d523f326152a5896899494789132d783a83705153b32302cde318723f
+  md5: f7ee898309c842102720093dd3d81251
+  attestations_sha256: 065ccb3a1c4582170c50552d42b63728fb5aa04ba736cd0644808418cf60cb76
+  depends:
+  - ros2-ament-cmake-gtest ==2.8.8
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2095
+  timestamp: 1792750911169
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-mypy-0.20.6-hb0f4dca_30.conda
+  sha256: aa951cfa03716f260bb5c19f442148a62879b6aa351ecddb26f838fb210ebe4a
+  md5: dec19aa41859bff595301f9a111ab672
+  attestations_sha256: ad6f2da7a351b61c9c323583a496ffdfdce38b39d8d7d3f29e7492a5e0673a9d
+  depends:
+  - ros2-ament-cmake-mypy ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2092
+  timestamp: 1792752834553
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-cmake-pytest-2.8.8-hb0f4dca_30.conda
+  sha256: 9009de1ebfbe7d0e53c4d4f0f21e583a96d596327c7063ce85094359a6e1a7de
+  md5: ae602ec184151538e631789fe7366651
+  attestations_sha256: 486efec86ff62bc9a69504d3fc0666ea72e9ce65c56bd3a741c1c9a297680a52
+  depends:
+  - ros2-ament-cmake-pytest ==2.8.8
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2097
+  timestamp: 1792750924198
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-copyright-0.20.6-hb0f4dca_30.conda
+  sha256: a1b061cc5c8587f07cb36dca1acd48624418106e8e2d35ae6e539e50046ac3d9
+  md5: ed739d114388139dfa77e7018f1290d9
+  attestations_sha256: 94a257e3ab0d9b9c5d4625b70c46118d05751515190fb24b993291199b59c0c7
+  depends:
+  - ros2-ament-copyright ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2091
+  timestamp: 1792751250196
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-flake8-0.20.6-hb0f4dca_30.conda
+  sha256: 207dde33e65069d902a104f57ddc5ae5130a0153b1fcd4a28301da43067efe05
+  md5: 98fa60eff56b548c811d583ace791285
+  attestations_sha256: 3f39dbfd0e1488503c49bc1998a6e7e59930e072e3de49d6ab061e84022e7e19
+  depends:
+  - ros2-ament-flake8 ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2072
+  timestamp: 1792750607292
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-lint-auto-0.20.6-hb0f4dca_30.conda
+  sha256: afa54913f423637728aa98b4ab36f2bcc04a87b13d85a4bef8228c817bc11865
+  md5: c6c78abb17bc7c555af857cbae1611b6
+  attestations_sha256: b8c0ddf84e43cd3faecdbb5d01e740e87103739eba808e29e7f096bff3c14021
+  depends:
+  - ros2-ament-lint-auto ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2091
+  timestamp: 1792751167478
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-lint-common-0.20.6-hb0f4dca_30.conda
+  sha256: 240611cc01d4b411dc07e9164723580cd720cf31364b21a59d20d569cd2e2cfb
+  md5: 339bede1ef60862ad887da190e361d20
+  attestations_sha256: 4bb79df6648f64493c6e9ce0e916209b63b902835a58b78a6259c09a02068e17
+  depends:
+  - ros2-ament-lint-common ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2098
+  timestamp: 1792753354885
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-mypy-0.20.6-hb0f4dca_30.conda
+  sha256: c1cdd7791963996aa98527e13a3d7cc873c7fc0a9481d2b6b07292d186853702
+  md5: d88f437a3d93e7cfc93d5e0f6f516e9e
+  attestations_sha256: f737d6362d6f6d003267e8b4445ffe17e932f64656b51373704cec6f1c7cd2a8
+  depends:
+  - ros2-ament-mypy ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2069
+  timestamp: 1792751827448
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-pep257-0.20.6-hb0f4dca_30.conda
+  sha256: 87c227aa0d8db07998d6f2bf74725bdda694afe4cbad55873d24e717f28dc2cd
+  md5: 588d89c150fe72ec025468c69a46a085
+  attestations_sha256: 98c93050cb8ee04b9192423261ff5c5b404033a7ce4b7205cbb34832b059f74e
+  depends:
+  - ros2-ament-pep257 ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2075
+  timestamp: 1792751154772
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ament-xmllint-0.20.6-hb0f4dca_30.conda
+  sha256: ab598a7fc874ed567759a744807a89d1f09c366ed298133c367bf4e48cd0b44c
+  md5: 4fe4afcc6897adc9b140f258e8ae0da9
+  attestations_sha256: dcbbf0dfabfead0b199eb5c78f7b81a95b9fb29aa9e513b97ee041243d119e6c
+  depends:
+  - ros2-ament-xmllint ==0.20.6
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2079
+  timestamp: 1792751318209
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-launch-3.9.8-hb0f4dca_30.conda
+  sha256: 3fb425145a4d22acf553df624dfde5860ca50b65de894514454afc3e302bde73
+  md5: 6f2c07f6812c70ec71cc78a891a6c0f5
+  attestations_sha256: 065e7bf26ff4e7fdae3e8ff1763d390901c4a429ddb350bdb896a76a85750cd5
+  depends:
+  - ros2-launch ==3.9.8
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2045
+  timestamp: 1792752786174
 - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-rmw-cyclonedds-cpp-4.1.5-hb0f4dca_30.conda
   sha256: fbd24726a83f3315cb06d3fb725c4c121ec475da47d3da5ee2cfcf205ebd7107
   md5: 5756382d64d34e1acbe553a1633655ef
@@ -4952,6 +5226,26 @@ packages:
   run_exports: {}
   size: 2066
   timestamp: 1792767038757
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros-environment-4.5.1-hb0f4dca_30.conda
+  sha256: 04654e391b4b70a33106ab26ba86ec93249d9fbc68eaa7b34264cfef7509cea5
+  md5: 783e76026478fb303d0bcc70909cbf06
+  attestations_sha256: c6269fb07fb6d0b59494c5a4e7a19c56d29706ff704b243e3b69557a0a0779ca
+  depends:
+  - ros2-ros-environment ==4.5.1
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2088
+  timestamp: 1792750259081
+- conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros-workspace-1.0.3-hb0f4dca_30.conda
+  sha256: 9605baa17518e8284b2d5bc40d695a7ecbee9d6ed1f688c5697e1de9805d70d6
+  md5: 7bbce55168dad7b95975547286441d07
+  attestations_sha256: 4cd9966e7af1acb9f577cf2829aa305ee60c106bd9248464d84524731b977ccd
+  depends:
+  - ros2-ros-workspace ==1.0.3
+  - ros2-distro-mutex 0.22.* lyrical_*
+  run_exports: {}
+  size: 2076
+  timestamp: 1792750255994
 - conda: https://prefix.dev/robostack-lyrical/linux-64/ros-lyrical-ros2cli-0.40.9-hb0f4dca_30.conda
   sha256: 7795eec00ae980548ec3996c7a3f8c5afcba0b5abdc8861974b0bbe7d7f7901d
   md5: c3d95e4249dd0198c58b1cbe7802dd54

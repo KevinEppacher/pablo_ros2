@@ -1,0 +1,17 @@
+[tool.mypy]
+python_version = "3.14"
+
+disallow_untyped_defs = true
+
+warn_return_any = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unreachable = true
+
+pretty = true
+show_error_codes = true
+
+# RoboStack's setuptools installation has no type stubs.
+[[tool.mypy.overrides]]
+module = "setuptools"
+ignore_missing_imports = true
