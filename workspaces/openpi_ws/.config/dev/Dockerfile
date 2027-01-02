@@ -1,45 +1,21 @@
-ARG PIXI_VERSION=0.85.0
+FROM ghcr.io/prefix-dev/pixi:0.85.0
 
-FROM ghcr.io/prefix-dev/pixi:${PIXI_VERSION}
-
-ARG USERNAME=ubuntu
 ARG USER_UID=1000
-ARG USER_GID=$USER_UID
+ARG USER_GID=1000
 
-RUN if ! id -u $USER_UID >/dev/null 2>&1; then \
-        groupadd --gid $USER_GID $USERNAME && \
-        useradd -s /bin/bash --uid $USER_UID --gid $USER_GID -m $USERNAME; \
-    fi
+RUN groupmod -g "$USER_GID" ubuntu && usermod -u "$USER_UID" -g "$USER_GID" ubuntu && \
+    apt-get update && apt-get install -y --no-install-recommends \
+        sudo git bash-completion libglx-mesa0 libegl-mesa0 libgl1-mesa-dri && \
+    echo 'ubuntu ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/ubuntu && \
+    chmod 0440 /etc/sudoers.d/ubuntu && rm -rf /var/lib/apt/lists/*
 
-# Copy environment initialization script
+ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 PATH="/home/ubuntu/.pixi/bin:${PATH}"
 COPY scripts/bash/init_pixi.bash /usr/local/bin/pixi_dev_init.sh
 
-# Install system dependencies, including Mesa drivers required for RViz2 rendering
-RUN apt-get update && \
-    apt-get install -y \
-        sudo \
-        libglx-mesa0 \
-        libegl-mesa0 \
-        libgl1-mesa-dri && \
-    echo "$USERNAME ALL=(root) NOPASSWD:ALL" > /etc/sudoers.d/$USERNAME && \
-    chmod 0440 /etc/sudoers.d/$USERNAME && \
-    rm -rf /var/lib/apt/lists/*
-
-# Configure UTF-8 locale required by RViz2 and other Qt applications
-ENV LANG=C.UTF-8
-ENV LC_ALL=C.UTF-8
-
-USER $USERNAME
-
-# Expose globally installed Pixi tools
-ENV PATH="/home/${USERNAME}/.pixi/bin:${PATH}"
-
-# Install Pixi ROS dependency management tool
+USER ubuntu
 RUN pixi global install pixi-ros==0.7.0
 
 WORKDIR /app
-
-# Initialize the environment in interactive shells
 RUN echo 'source /app/.config/dev/scripts/bash/.bash_aliases' >> ~/.bashrc && \
     echo 'source /usr/local/bin/pixi_dev_init.sh' >> ~/.bashrc
 

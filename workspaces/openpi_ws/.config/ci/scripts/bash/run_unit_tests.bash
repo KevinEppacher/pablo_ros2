@@ -2,39 +2,29 @@
 set -euo pipefail
 
 GREEN='\033[0;32m'
-RED='\033[0;31m'
 CYAN='\033[0;36m'
 BOLD='\033[1m'
 RESET='\033[0m'
 
-echo -e "${BOLD}${CYAN}Installing workspace dependencies...${RESET}"
 pixi install --locked
-
-echo
-echo -e "${BOLD}${CYAN}Building workspace...${RESET}"
 pixi run build
 
-echo
-echo -e "${BOLD}${CYAN}Running package tests...${RESET}"
+available=$(pixi run colcon list --base-paths src --names-only)
+log_file=$(mktemp)
+trap 'rm -f "$log_file"' EXIT
 
 run_colcon_tests() {
     local package="$1"
-    local log_file
+    if ! grep -Fxq "$package" <<< "$available"; then
+        echo "Missing CI package: $package" >&2
+        return 1
+    fi
 
-    log_file="$(mktemp)"
-
-    if pixi run test \
-        --event-handlers console_direct+ \
-        --packages-select "$package" \
-        >"$log_file" 2>&1
-    then
-        echo -e "${GREEN}✓ ${package}${RESET}"
-        rm -f "$log_file"
+    if pixi run test --packages-select "$package" --event-handlers console_direct+ >"$log_file" 2>&1; then
+        printf '\033[32m✓ %s\033[0m\n' "$package"
     else
-        echo -e "${BOLD}${RED}✗ ${package} failed${RESET}"
-        echo
-        cat "$log_file"
-        rm -f "$log_file"
+        cat "$log_file" >&2
+        pixi run test-result --test-result-base "build/$package"
         return 1
     fi
 }
