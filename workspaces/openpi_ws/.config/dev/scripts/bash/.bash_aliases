@@ -1,8 +1,10 @@
 # Dependency management
 alias pdi='pixi-ros init --distro lyrical --platform linux-64 --dev && pixi install'
+
 # Workspace management
 alias cclean='pixi run clean'
 alias s='source install/setup.bash'
+
 # Build
 alias cb='pixi run build'
 alias cbs='pixi run build && source install/setup.bash'
